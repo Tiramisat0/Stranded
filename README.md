@@ -18,7 +18,7 @@ Scattered across the planet are powerful weapons, each offering unique **perks a
   <img src="\bin\Assets\Backgrounds\titleText.png" width="600" />
 </p>
 
-**Stranded** is a cinematic **2D platformer game built in Java**, designed to showcase core game development concepts such as movement mechanics, collision detection, enemy behavior, and level progression.
+**Stranded** is a cinematic **2D platformer run-n-gun game built in Java**, designed to showcase core game development concepts such as movement mechanics, collision detection, enemy behavior, and level progression.
 
 
 ## 🎮 Gameplay Overview
